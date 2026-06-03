@@ -24,7 +24,7 @@ do
 done
 sort "$TMPFILE2" > "$TMPFILE1"
 
-/bin/ls -d ./*.C | cut -b 3- > "$TMPFILE2"
+/bin/ls -d ./*.C | cut -b 3- | sort > "$TMPFILE2"
 
 cmp "$TMPFILE1" "$TMPFILE2" > /dev/null
 if [ $? = 0 ]
